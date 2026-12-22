@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
-"""BrutxGmail v2.0 - local Gmail security helper.
-No Gmail login attempts, password guessing, scraping, or account access.
+print(paint(f"             IRTAZA TECH • GMAIL SECURITY HELPER v{VERSION}", "magenta"))No Gmail login attempts, password guessing, scraping, or account access.
 """
 import re
 import secrets
