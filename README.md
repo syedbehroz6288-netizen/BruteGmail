@@ -15,7 +15,7 @@
 ```bash
 pkg update
 pkg install python git -y
-git clone https://github.com/YOUR-USERNAME/BrutxGmail.git
+git clone https://github.com/syedbehroz6288-netizen/BrutxGmail.git
 cd BrutxGmail
 bash install.sh
 brutxgmail
