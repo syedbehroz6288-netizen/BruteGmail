@@ -4,8 +4,12 @@ set -e
 APP_DIR="$HOME/BrutxGmail"
 BIN_DIR="$PREFIX/bin"
 
-echo "[*] Installing BrutxGmail..."
-mkdir -p "$APP_DIR"
+echo "================================"
+echo "          IRTAZA TECH"
+echo "       BrutxGmail Installer"
+echo "================================"
+echo ""
+echo "[*] Installing BrutxGmail..."mkdir -p "$APP_DIR"
 cp brutxgmail.py "$APP_DIR/brutxgmail.py"
 chmod +x "$APP_DIR/brutxgmail.py"
 
