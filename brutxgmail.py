@@ -1,6 +1,4 @@
 #!/usr/bin/env python3
-print(paint(f"             IRTAZA TECH • GMAIL SECURITY HELPER v{VERSION}", "magenta"))No Gmail login attempts, password guessing, scraping, or account access.
-"""
 import re
 import secrets
 import string
@@ -25,8 +23,7 @@ def banner():
 | |_) | |  | |_| | |_  | |  | | (_| \__ \ | |
 |____/|_|   \__,_|\__| |_|  |_|\__,_|___/_|_|
 """, "cyan"))
-    print(paint(f"             GMAIL SECURITY HELPER v{VERSION}", "magenta"))
-    print(paint("             TERMUX • PYTHON • LOCAL CHECKS", "yellow"))
+    print(paint(f"             IRTAZA TECH • GMAIL SECURITY HELPER v{VERSION}", "magenta"))
     print("-" * 54)
 
 def valid_gmail(address):
